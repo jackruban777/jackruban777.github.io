@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Alex Morgan</h1>
+    <button id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="about">
+      <img src="images/avatar.png" alt="Illustrated avatar of Alex Morgan, a web developer">
+      <div>
+        <h2>About Me</h2>
+        <p>Hi, I'm <strong>Alex</strong>, a beginner <em>front-end web developer</em> who loves turning ideas into clean, accessible web pages. I am currently learning HTML, CSS and JavaScript and building small projects to practise.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>Responsive Design</li>
+        <li>Accessibility</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article>
+          <img src="images/p1.png" alt="Bar chart illustrating the Weather Dashboard project">
+          <div>
+            <h3>Weather Dashboard</h3>
+            <p>A responsive dashboard that shows a five-day forecast using a public weather API.</p>
+          </div>
+        </article>
+        <article>
+          <img src="images/p2.png" alt="Phone screen with list rows illustrating the To-Do App project">
+          <div>
+            <h3>To-Do App</h3>
+            <p>A simple task manager with add, complete and delete actions built in vanilla JavaScript.</p>
+          </div>
+        </article>
+        <article>
+          <img src="images/p3.png" alt="Framed landscape picture illustrating the Photo Gallery project">
+          <div>
+            <h3>Photo Gallery</h3>
+            <p>A CSS Grid gallery that adapts from one to four columns depending on screen width.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" action="#" method="post" novalidate>
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" aria-describedby="email-error">
+          <p id="email-error" class="error" role="alert"></p>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+        <p id="form-status" class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <button id="back-to-top" type="button" aria-label="Back to top">&uarr; Top</button>
+
+  <footer>
+    <p>&copy; 2026 Alex Morgan. Built with HTML &amp; CSS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
